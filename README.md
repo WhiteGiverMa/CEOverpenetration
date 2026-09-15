@@ -1,3 +1,6 @@
+> **开发已迁移，本仓库封存保留历史。** 最新源码与后续维护请访问 [rimmaid-patches/CEOverpenetration](https://github.com/WhiteGiverMa/rimmaid-patches/tree/main/mods/CEOverpenetration)。原有提交、标签和文件仍保留。
+> Development has moved to [rimmaid-patches/CEOverpenetration](https://github.com/WhiteGiverMa/rimmaid-patches/tree/main/mods/CEOverpenetration). This repository is archived for its existing history.
+
 # CE Overpenetration
 
 Combat Extended 子 mod — 子弹穿过敌人继续飞行。
